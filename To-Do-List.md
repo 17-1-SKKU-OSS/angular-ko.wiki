@@ -18,7 +18,12 @@ TASK2.
   강형석
     
   김준영
-    
+  
+    angular-ko/public/docs/ts/latest/guide/hierarchical-dependency-injection.jade
+
+    angular-ko/public/docs/ts/latest/guide/setup-systemjs-anatomy.jade
+
+  
 ---
 TASK3.
 이후 지킬 테마를 이용해서 스태틱 페이지 작성.
