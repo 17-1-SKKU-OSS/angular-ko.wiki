@@ -8,8 +8,11 @@ TASK2.
 진행 완료되면 문서 오른쪽에 완료라고 적어주세요.
 
   조성환
+
     angular-ko/public/docs/ts/latest/cookbook/visual-studio-2015.jade
+
     angular-ko/public/docs/ts/latest/cookbook/dynamic-form.jade
+
 
   강형석
     
