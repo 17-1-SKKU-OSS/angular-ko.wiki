@@ -19,7 +19,7 @@ TASK2.
     
   김준영
   
-    angular-ko/public/docs/ts/latest/guide/hierarchical-dependency-injection.jade
+    angular-ko/public/docs/ts/latest/guide/hierarchical-dependency-injection.jade (6/4 완료)
 
     angular-ko/public/docs/ts/latest/guide/setup-systemjs-anatomy.jade
 
