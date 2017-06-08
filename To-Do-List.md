@@ -21,7 +21,7 @@ TASK2.
   
     angular-ko/public/docs/ts/latest/guide/hierarchical-dependency-injection.jade (6/4 완료)
 
-    angular-ko/public/docs/ts/latest/guide/setup-systemjs-anatomy.jade
+    angular-ko/public/docs/ts/latest/guide/setup-systemjs-anatomy.jade (6/7 완료, 6/8 pull req)
 
   
 ---
