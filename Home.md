@@ -20,6 +20,8 @@ Angular-io는 Angular 2, Angular 1, Angular Material, AngularFire 등의 Angular
 
 자세한 사항은 [Angular-ko](https://github.com/angular/angular-ko) 저장소에서 확인하세요.
 
+---
+
 ### Angular-ko 번역 작업
 이 저장소는 [Angular-ko](https://github.com/angular/angular-ko) 한글화 작업에 기여하기 위한 저장소입니다.
 
