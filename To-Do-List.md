@@ -10,9 +10,9 @@ TASK2.
 
   조성환
 
-    angular-ko/public/docs/ts/latest/cookbook/visual-studio-2015.jade
+    angular-ko/public/docs/ts/latest/cookbook/visual-studio-2015.jade(완료)
 
-    angular-ko/public/docs/ts/latest/cookbook/dynamic-form.jade
+    angular-ko/public/docs/ts/latest/cookbook/dynamic-form.jade(완료)
 
 
   강형석
@@ -33,4 +33,7 @@ TASK2.
   
 ---
 TASK3.
+
 이후 지킬 테마를 이용해서 스태틱 페이지 작성.
+
+---
