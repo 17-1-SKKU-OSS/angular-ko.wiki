@@ -1,1 +1,1 @@
-<div style="text-align:center"><img src="https://angular.io/resources/images/logos/angular/angular.svg" width="48"></div>
+<div style="margin:auto"><img src="https://angular.io/resources/images/logos/angular/angular.svg" width="48"></div>
