@@ -1,7 +1,35 @@
-# Angular-ko 번역 작업
-
-## Angular란?
+## OSS Angular-ko 번역 작업
+---
+### Angular란?
 
   싱글 페이지 어플리케이션을 보다 쉽게 개발하기 위해 개발 된 자바스크립트 기반 front-end 오픈소스 웹 어플리케이션 프레임워크다. 2009년 구글 직원이 개발하기 시작하여 MIT 라이선스를 보유하고 오픈소스 라이브러리로 채택되었다.
   AngularJS의 주된 목표는 MVC, MVMM 개발 구조 패턴과 웹 어플리케이션에서 주로 사용되는 모듈들을 client-side에 지원하여 개발과 테스트   과정을 단순하게 만드는 것이다. AngularJS는 사용자가 만든 커스텀 태그가 내장된 HTML 페이지를 읽는 방식으로 동작하며 이 태그 속성을 directive로 해석하여 입출력 값을 자바스크립트의 model의 일종인 변수와 binding한다.
   이처럼 AngularJS 프레임워크는 전통적인 HTML을 인정하고 이를 확장하여 2-way data binding을 통한 동적인 컨텐츠를 구현하고 자동적으로 모델과 뷰의 바인딩을 가능하게 한다.
+---
+
+### Angular-ko란?
+
+[Angular-ko](https://github.com/angular/angular-ko)는 [Angular.io](https://angular.io/)의 공식 한글화 작업을 위한 저장소이며 Angular.io는 Angular2의 문서를 위한 사이트입니다.
+
+Angular-io는 Angular 2, Angular 1, Angular Material, AngularFire 등의 Angular와 관련된 유용한 자료들의 링크를 포함하고 있으며 Angular를 사용하기 위한 다수의 가이드를 포함하고 있습니다.
+
+현재 한글화 관련 작업을 pull request를 통해 받고 있으며 이를 통해 Angular-ko에 기여할 수 있습니다.
+
+자세한 사항은 [Angular-ko](https://github.com/angular/angular-ko) 저장소에서 확인하세요.
+
+### Angular-ko 번역 작업
+이 저장소는 [Angular-ko](https://github.com/angular/angular-ko) 한글화 작업에 기여하기 위한 저장소입니다.
+
+---
+### 번역 문서
+이 저장소에서 번역하여 pull request한 문서는 다음과 같습니다.
+
+    angular-ko/public/docs/ts/latest/cookbook/visual-studio-2015.jade
+
+    angular-ko/public/docs/ts/latest/cookbook/dynamic-form.jade
+
+    angular-ko/public/docs/ts/latest/guide/hierarchical-dependency-injection.jade
+
+    angular-ko/public/docs/ts/latest/guide/setup-systemjs-anatomy.jade
+
+---
