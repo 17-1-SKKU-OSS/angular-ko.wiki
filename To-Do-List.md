@@ -16,6 +16,13 @@ TASK2.
 
 
   강형석
+
+    angular-ko/public/docs/ts/latest/cookbook/component-communication.jade(완료)
+
+    angular-ko/public/about/index.jade(완료)
+
+    angular-ko/public/docs/ts/latest/resources.jade(완료)
+
     
   김준영
   
