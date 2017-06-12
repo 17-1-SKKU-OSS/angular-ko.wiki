@@ -10,6 +10,8 @@
 
 공식 개발성정의 angular.io 기본 폴더는 angular-ko폴더와 같습니다.
 
+---
+
 ### gulp version mismatch 문제
 
     npm install -g harp gulp
@@ -19,6 +21,8 @@ global로 설치되는 gulp의 버젼과 npm install로 설치되는 gulp 버젼
     npm install gulp@3.9.0 --save
 
 다음 명령어를 통해 특정 gulp 버젼을 설치하면 해결됩니다.
+
+---
 
 ### yarn version mismatch 문제
 
