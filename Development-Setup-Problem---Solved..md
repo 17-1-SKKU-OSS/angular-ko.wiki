@@ -33,28 +33,37 @@ yarn의 특정 버전 사이에 설치해야 하나 아직 해결을 못하였�
 개발 설정(Development Setup) ( 우분투 16.04 LTS에서 동작 확인 )
 
 1. apt-get 을 통해서 npm 을 설치하세요.
+
     sudo apt-get install npm
 
 2. Angular 리포지토리를 클론하세요.
+
     git clone https://github.com/angular/angular.git
 
 3. 2번에서 클론했던 동일한 폴더에 번역을 진행하는 프로젝트를 클론하세요.
+
     ex) git clone https://github.com/17-1-SKKU-OSS/angular-ko.git
 
 4. angular-ko 디렉토리로 이동하세요.
+
     cd angular-ko
 
 5. 필요한 라이브러리들을 설치하세요.
+
     npm install
 
 6. harp 및 gulp@3.9.0을 설치하세요, 버전이 맞지 않으면 동작하지 않습니다.
+
     npm install -g harp gulp@3.9.0
 
 7. node-sass를 리빌드 하세요.
+
     npm rebuild node-sass
 
 8. gulp로 웹 서버를 실행시키세요.
+
     gulp serve-and-sync
 
 8. 웹 브라우저로 페이지에 접근해보세요.
+
 기본 주소 : http://localhost:3000/
