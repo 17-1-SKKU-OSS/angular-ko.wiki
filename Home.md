@@ -68,4 +68,9 @@ Angular-io는 Angular 2, Angular 1, Angular Material, AngularFire 등의 Angular
 
     angular-ko/public/docs/ts/latest/guide/setup-systemjs-anatomy.jade
 
+   cookbook/component-communication.jade
+
+    index.jade
+
+    resources.jade
 ---
