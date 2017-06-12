@@ -18,3 +18,8 @@ global로 설치되는 gulp의 버젼과 npm install로 설치되는 gulp 버젼
 
     npm install gulp@3.9.0 --save
 
+다음 명령어를 통해 특정 gulp 버젼을 설치하면 해결됩니다.
+
+### yarn version mismatch 문제
+
+yarn의 특정 버전 사이에 설치해야 하나 아직 해결을 못하였습니다.
