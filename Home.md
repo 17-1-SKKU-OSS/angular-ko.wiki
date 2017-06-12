@@ -1,1 +1,1 @@
-Welcome to the angular-ko wiki!
+![test](https://angular.io/resources/images/logos/angular/angular.svg)
