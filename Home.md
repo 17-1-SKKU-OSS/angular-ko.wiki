@@ -1,1 +1,1 @@
-![test](https://angular.io/resources/images/logos/angular/angular.svg)
+<img src="https://angular.io/resources/images/logos/angular/angular.svg" width="48">
