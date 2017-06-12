@@ -4,7 +4,7 @@
 
   cookbook/visual-studio-2015.jade
 
-    AngularJS를 이용하여 개발하려는 개발자 중 visual studio IDE를 선호하는 개발자들이 있습니다. ASP.NET 4.X 프로젝트를 통해 visual studio로 개발하기 위한 개발환경 구성 방법을 안내하는 문서입니다.
+   AngularJS를 이용하여 개발하려는 개발자 중 visual studio IDE를 선호하는 개발자들이 있습니다. ASP.NET 4.X 프로젝트를 통해 visual studio로 개발하기 위한 개발환경 구성 방법을 안내하는 문서입니다.
 
   cookbook/dynamic-form.jade
 
