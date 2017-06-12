@@ -1,6 +1,6 @@
 ## 한글화를 위한 Angular-ko 설치과정 중 문제점
 
-이 페이지는 한글화 한 Angular-ko를 local에서 확인하기 위한 개발설정 과정주엥 발생한 문제를 설명합니다.
+이 페이지는 한글화 한 Angular-ko를 local에서 확인하기 위한 개발설정 과정중에 발생한 문제를 설명합니다.
 
 [공식 개발설정 설명](https://github.com/angular/angular-ko/blob/master/CONTRIBUTING.md)은 다음을 참고하세요.
 
