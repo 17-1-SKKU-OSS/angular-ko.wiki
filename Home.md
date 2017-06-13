@@ -14,6 +14,7 @@ Team Wiki : https://github.com/17-1-SKKU-OSS/angular-ko/wiki
 Team Page : https://17-1-skku-oss.github.io/168A/
 
 Example Site : http://52.79.109.195:3000/docs/ts/latest/cookbook/component-relative-paths.html
+
                http://52.79.109.195:3000/docs/ts/latest/cookbook/visual-studio-2015.html
 
 ---
