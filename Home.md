@@ -22,11 +22,11 @@ http://52.79.109.195:3000/docs/ts/latest/cookbook/visual-studio-2015.html
 ### 168A Team 구성원 소개 (github account & email)
 
 강형석 : hskang9 / hskang9@gmail.com
-
+역할: static page 제작 및 설정, reveal.js 피피티 검토, angular 한글화
 김준영 : bluecri / kjy_1234567@naver.com
-
+역할: static page 제작, angular 한글화
 조성환 : cshwan96 / csh4129@naver.com
-
+역할: static page 검토, reveal.js 피피티 제작, angular 한글화
 ---
 
 ### 선정 커뮤니티 기여 방법
